@@ -14,14 +14,14 @@ x install gitpane
 
 ## Code insight
 
-Total: **99,700** lines of code across **349** files in the top 5 languages.
+Total: **99,768** lines of code across **349** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 65,027 | 1,794 | 4,580 | 191 |
-| JavaScript | 32,501 | 73 | 1,703 | 141 |
+| JavaScript | 32,568 | 73 | 1,705 | 141 |
 | Python | 1,384 | 7 | 143 | 12 |
-| Css | 379 | 0 | 30 | 3 |
+| Css | 380 | 0 | 30 | 3 |
 | Json | 170 | 0 | 0 | 2 |
 
 ## OpenSSF Scorecard
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.20.2` (2026-11-27)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-29
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 144 · **Forks**: 5 · **Open issues**: 119 · **Contributors**: 3
+- **Stars**: 144 · **Forks**: 5 · **Open issues**: 121 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 84 · **Merged PRs**: 174 · **Open PRs**: 0 · **Closed issues**: 119 · **Open issues**: 0 · **Commits**: 1055
+- **Releases**: 84 · **Merged PRs**: 176 · **Open PRs**: 0 · **Closed issues**: 121 · **Open issues**: 0 · **Commits**: 1063
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 21 | 103 | 0 | 87 | 0 | 171 |
-| last60d | 2026-09-29 | 21 | 106 | 0 | 88 | 0 | 253 |
-| 90d | 2026-08-30 | 26 | 128 | 0 | 104 | 0 | 301 |
-| last180d | 2026-06-01 | 48 | 170 | 0 | 115 | 0 | 539 |
-| 360d | 2025-12-03 | 84 | 174 | 0 | 119 | 0 | 780 |
-| last720d | 2024-12-08 | 84 | 174 | 0 | 119 | 0 | 1055 |
+| 30d | 2026-10-30 | 21 | 96 | 0 | 80 | 0 | 0 |
+| last60d | 2026-09-30 | 21 | 108 | 0 | 90 | 0 | 0 |
+| 90d | 2026-08-31 | 26 | 130 | 0 | 106 | 0 | 0 |
+| last180d | 2026-06-02 | 47 | 172 | 0 | 117 | 0 | 0 |
+| 360d | 2025-12-04 | 84 | 176 | 0 | 121 | 0 | 0 |
+| last720d | 2024-12-09 | 84 | 176 | 0 | 121 | 0 | 1063 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for gitpane lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:38:08Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:16:43Z._
