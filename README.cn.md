@@ -14,15 +14,15 @@ x install gitpane
 
 ## 代码洞察
 
-合计: **99,768** 行代码（覆盖前 5 种语言、共 **349** 个文件）。
+合计: **100,041** 行代码（覆盖前 5 种语言、共 **351** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 65,027 | 1,794 | 4,580 | 191 |
-| JavaScript | 32,568 | 73 | 1,705 | 141 |
+| Rust | 65,122 | 1,794 | 4,581 | 191 |
+| JavaScript | 32,743 | 73 | 1,723 | 143 |
 | Python | 1,384 | 7 | 143 | 12 |
 | Css | 380 | 0 | 30 | 3 |
-| Json | 170 | 0 | 0 | 2 |
+| Json | 173 | 0 | 0 | 2 |
 
 ## OpenSSF Scorecard 评分
 
@@ -41,44 +41,48 @@ x install gitpane
 
 ## 发布
 
-- **最新版本**: `v0.20.3` (2026-11-29)
-- **最近提交**: 2026-11-29
+- **最新版本**: `v0.20.4` (2026-12-03)
+- **最近提交**: 2026-12-03
 - **Release 含资产**: 11 个
 
 ## 流行度
 
-- **Star**: 144 · **Fork**: 5 · **开放 issue**: 122 · **贡献者**: 3
+- **Star**: 144 · **Fork**: 5 · **开放 issue**: 124 · **贡献者**: 3
 
 ## 累计统计
 
-- **发布数**: 85 · **已合并 PR**: 177 · **开放 PR**: 0 · **已关闭 issue**: 121 · **开放 issue**: 1 · **提交数**: 1065
+- **发布数**: 86 · **已合并 PR**: 181 · **开放 PR**: 2 · **已关闭 issue**: 124 · **开放 issue**: 0 · **提交数**: 1083
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 18 | 94 | 0 | 75 | 1 | 153 |
-| last60d | 2026-10-03 | 22 | 109 | 0 | 90 | 1 | 260 |
-| 90d | 2026-09-03 | 27 | 131 | 0 | 106 | 1 | 305 |
-| last180d | 2026-06-05 | 47 | 173 | 0 | 117 | 1 | 536 |
-| 360d | 2025-12-07 | 85 | 177 | 0 | 121 | 1 | 787 |
-| last720d | 2024-12-12 | 85 | 177 | 0 | 121 | 1 | 1065 |
+| 30d | 2026-11-04 | 19 | 97 | 2 | 77 | 0 | 165 |
+| last60d | 2026-10-05 | 23 | 113 | 2 | 93 | 0 | 272 |
+| 90d | 2026-09-05 | 28 | 134 | 2 | 108 | 0 | 317 |
+| last180d | 2026-06-07 | 47 | 176 | 2 | 118 | 0 | 548 |
+| 360d | 2025-12-09 | 86 | 181 | 2 | 124 | 0 | 799 |
+| last720d | 2024-12-14 | 86 | 181 | 2 | 124 | 0 | 1083 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [gitpane-aarch64-apple-darwin.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.3/gitpane-aarch64-apple-darwin.tar.gz) | 5.0 MiB | `native/darwin/arm64` |
-| [gitpane-aarch64-unknown-linux-gnu.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.3/gitpane-aarch64-unknown-linux-gnu.tar.gz) | 5.9 MiB | `native/linux/arm64/glibc` |
-| [gitpane-explorer-darwin-arm64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.3/gitpane-explorer-darwin-arm64.vsix) | 5.4 MiB | `native/darwin/arm64` |
-| [gitpane-explorer-darwin-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.3/gitpane-explorer-darwin-x64.vsix) | 5.5 MiB | `native/darwin/x64` |
-| [gitpane-explorer-linux-arm64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.3/gitpane-explorer-linux-arm64.vsix) | 6.3 MiB | `native/linux/arm64` |
-| [gitpane-explorer-linux-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.3/gitpane-explorer-linux-x64.vsix) | 6.3 MiB | `other` |
-| [gitpane-explorer-win32-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.3/gitpane-explorer-win32-x64.vsix) | 5.4 MiB | `native/win/x64` |
-| [gitpane-x86_64-apple-darwin.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.3/gitpane-x86_64-apple-darwin.tar.gz) | 5.2 MiB | `native/darwin/x64` |
-| [gitpane-x86_64-pc-windows-msvc.zip](https://github.com/affromero/gitpane/releases/download/v0.20.3/gitpane-x86_64-pc-windows-msvc.zip) | 5.2 MiB | `native/win/x64` |
-| [gitpane-x86_64-unknown-linux-gnu.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.3/gitpane-x86_64-unknown-linux-gnu.tar.gz) | 6.0 MiB | `native/linux/x64/glibc` |
-| [gitpane-x86_64-unknown-linux-musl.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.3/gitpane-x86_64-unknown-linux-musl.tar.gz) | 6.3 MiB | `native/linux/x64/musl` |
+| [gitpane-aarch64-apple-darwin.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.4/gitpane-aarch64-apple-darwin.tar.gz) | 5.0 MiB | `native/darwin/arm64` |
+| [gitpane-aarch64-unknown-linux-gnu.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.4/gitpane-aarch64-unknown-linux-gnu.tar.gz) | 5.9 MiB | `native/linux/arm64/glibc` |
+| [gitpane-explorer-darwin-arm64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.4/gitpane-explorer-darwin-arm64.vsix) | 5.4 MiB | `native/darwin/arm64` |
+| [gitpane-explorer-darwin-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.4/gitpane-explorer-darwin-x64.vsix) | 5.5 MiB | `native/darwin/x64` |
+| [gitpane-explorer-linux-arm64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.4/gitpane-explorer-linux-arm64.vsix) | 6.3 MiB | `native/linux/arm64` |
+| [gitpane-explorer-linux-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.4/gitpane-explorer-linux-x64.vsix) | 6.3 MiB | `other` |
+| [gitpane-explorer-win32-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.4/gitpane-explorer-win32-x64.vsix) | 5.4 MiB | `native/win/x64` |
+| [gitpane-x86_64-apple-darwin.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.4/gitpane-x86_64-apple-darwin.tar.gz) | 5.2 MiB | `native/darwin/x64` |
+| [gitpane-x86_64-pc-windows-msvc.zip](https://github.com/affromero/gitpane/releases/download/v0.20.4/gitpane-x86_64-pc-windows-msvc.zip) | 5.2 MiB | `native/win/x64` |
+| [gitpane-x86_64-unknown-linux-gnu.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.4/gitpane-x86_64-unknown-linux-gnu.tar.gz) | 6.0 MiB | `native/linux/x64/glibc` |
+| [gitpane-x86_64-unknown-linux-musl.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.4/gitpane-x86_64-unknown-linux-musl.tar.gz) | 6.3 MiB | `native/linux/x64/musl` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/gitpane) 上共有 **6** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**2** 个 ⚠️ 使用旧版本。
 
 ## 改进这些数据
 
@@ -89,4 +93,4 @@ gitpane 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261202.yml` · 2026-12-02T23:16:09Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T01:41:06Z._
