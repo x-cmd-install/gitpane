@@ -41,7 +41,7 @@ x install gitpane
 
 ## 发布
 
-- **最新版本**: `v0.20.4` (2026-12-03)
+- **最新版本**: `v0.20.5` (2026-12-08)
 - **最近提交**: 2026-12-08
 - **Release 含资产**: 11 个
 
@@ -51,34 +51,34 @@ x install gitpane
 
 ## 累计统计
 
-- **发布数**: 86 · **已合并 PR**: 185 · **开放 PR**: 0 · **已关闭 issue**: 126 · **开放 issue**: 0 · **提交数**: 1114
+- **发布数**: 87 · **已合并 PR**: 186 · **开放 PR**: 0 · **已关闭 issue**: 126 · **开放 issue**: 0 · **提交数**: 1116
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 17 | 96 | 0 | 77 | 0 | 152 |
-| last60d | 2026-10-09 | 23 | 116 | 0 | 95 | 0 | 296 |
-| 90d | 2026-09-09 | 26 | 132 | 0 | 104 | 0 | 322 |
-| last180d | 2026-06-11 | 45 | 173 | 0 | 119 | 0 | 558 |
-| 360d | 2025-12-13 | 86 | 185 | 0 | 126 | 0 | 824 |
-| last720d | 2024-12-18 | 86 | 185 | 0 | 126 | 0 | 1114 |
+| 30d | 2026-11-09 | 18 | 95 | 0 | 76 | 0 | 153 |
+| last60d | 2026-10-10 | 24 | 117 | 0 | 95 | 0 | 297 |
+| 90d | 2026-09-10 | 27 | 129 | 0 | 102 | 0 | 323 |
+| last180d | 2026-06-12 | 46 | 174 | 0 | 119 | 0 | 559 |
+| 360d | 2025-12-14 | 87 | 186 | 0 | 126 | 0 | 825 |
+| last720d | 2024-12-19 | 87 | 186 | 0 | 126 | 0 | 1116 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [gitpane-aarch64-apple-darwin.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.4/gitpane-aarch64-apple-darwin.tar.gz) | 5.0 MiB | `native/darwin/arm64` |
-| [gitpane-aarch64-unknown-linux-gnu.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.4/gitpane-aarch64-unknown-linux-gnu.tar.gz) | 5.9 MiB | `native/linux/arm64/glibc` |
-| [gitpane-explorer-darwin-arm64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.4/gitpane-explorer-darwin-arm64.vsix) | 5.4 MiB | `native/darwin/arm64` |
-| [gitpane-explorer-darwin-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.4/gitpane-explorer-darwin-x64.vsix) | 5.5 MiB | `native/darwin/x64` |
-| [gitpane-explorer-linux-arm64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.4/gitpane-explorer-linux-arm64.vsix) | 6.3 MiB | `native/linux/arm64` |
-| [gitpane-explorer-linux-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.4/gitpane-explorer-linux-x64.vsix) | 6.3 MiB | `other` |
-| [gitpane-explorer-win32-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.4/gitpane-explorer-win32-x64.vsix) | 5.4 MiB | `native/win/x64` |
-| [gitpane-x86_64-apple-darwin.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.4/gitpane-x86_64-apple-darwin.tar.gz) | 5.2 MiB | `native/darwin/x64` |
-| [gitpane-x86_64-pc-windows-msvc.zip](https://github.com/affromero/gitpane/releases/download/v0.20.4/gitpane-x86_64-pc-windows-msvc.zip) | 5.2 MiB | `native/win/x64` |
-| [gitpane-x86_64-unknown-linux-gnu.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.4/gitpane-x86_64-unknown-linux-gnu.tar.gz) | 6.0 MiB | `native/linux/x64/glibc` |
-| [gitpane-x86_64-unknown-linux-musl.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.4/gitpane-x86_64-unknown-linux-musl.tar.gz) | 6.3 MiB | `native/linux/x64/musl` |
+| [gitpane-aarch64-apple-darwin.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.5/gitpane-aarch64-apple-darwin.tar.gz) | 4.3 MiB | `native/darwin/arm64` |
+| [gitpane-aarch64-unknown-linux-gnu.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.5/gitpane-aarch64-unknown-linux-gnu.tar.gz) | 4.9 MiB | `native/linux/arm64/glibc` |
+| [gitpane-explorer-darwin-arm64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.5/gitpane-explorer-darwin-arm64.vsix) | 4.7 MiB | `native/darwin/arm64` |
+| [gitpane-explorer-darwin-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.5/gitpane-explorer-darwin-x64.vsix) | 5.0 MiB | `native/darwin/x64` |
+| [gitpane-explorer-linux-arm64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.5/gitpane-explorer-linux-arm64.vsix) | 5.2 MiB | `native/linux/arm64` |
+| [gitpane-explorer-linux-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.5/gitpane-explorer-linux-x64.vsix) | 5.5 MiB | `other` |
+| [gitpane-explorer-win32-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.5/gitpane-explorer-win32-x64.vsix) | 5.4 MiB | `native/win/x64` |
+| [gitpane-x86_64-apple-darwin.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.5/gitpane-x86_64-apple-darwin.tar.gz) | 4.7 MiB | `native/darwin/x64` |
+| [gitpane-x86_64-pc-windows-msvc.zip](https://github.com/affromero/gitpane/releases/download/v0.20.5/gitpane-x86_64-pc-windows-msvc.zip) | 5.2 MiB | `native/win/x64` |
+| [gitpane-x86_64-unknown-linux-gnu.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.5/gitpane-x86_64-unknown-linux-gnu.tar.gz) | 5.2 MiB | `native/linux/x64/glibc` |
+| [gitpane-x86_64-unknown-linux-musl.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.5/gitpane-x86_64-unknown-linux-musl.tar.gz) | 5.3 MiB | `native/linux/x64/musl` |
 
 ## 改进这些数据
 
@@ -89,4 +89,4 @@ gitpane 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T13:09:14Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T12:40:50Z._
