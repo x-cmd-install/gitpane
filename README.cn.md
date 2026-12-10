@@ -14,14 +14,14 @@ x install gitpane
 
 ## 代码洞察
 
-合计: **104,581** 行代码（覆盖前 5 种语言、共 **364** 个文件）。
+合计: **112,726** 行代码（覆盖前 5 种语言、共 **384** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 68,555 | 1,802 | 4,837 | 199 |
-| JavaScript | 33,843 | 80 | 1,789 | 148 |
+| Rust | 75,465 | 1,832 | 5,200 | 217 |
+| JavaScript | 35,073 | 89 | 1,855 | 150 |
 | Python | 1,384 | 7 | 143 | 12 |
-| Css | 380 | 0 | 30 | 3 |
+| Css | 384 | 0 | 30 | 3 |
 | Json | 178 | 0 | 0 | 2 |
 
 ## OpenSSF Scorecard 评分
@@ -41,44 +41,44 @@ x install gitpane
 
 ## 发布
 
-- **最新版本**: `v0.20.5` (2026-12-08)
-- **最近提交**: 2026-12-08
+- **最新版本**: `v0.21.0` (2026-12-09)
+- **最近提交**: 2026-12-10
 - **Release 含资产**: 11 个
 
 ## 流行度
 
-- **Star**: 145 · **Fork**: 5 · **开放 issue**: 126 · **贡献者**: 3
+- **Star**: 145 · **Fork**: 5 · **开放 issue**: 130 · **贡献者**: 3
 
 ## 累计统计
 
-- **发布数**: 87 · **已合并 PR**: 186 · **开放 PR**: 0 · **已关闭 issue**: 126 · **开放 issue**: 0 · **提交数**: 1116
+- **发布数**: 88 · **已合并 PR**: 192 · **开放 PR**: 0 · **已关闭 issue**: 129 · **开放 issue**: 1 · **提交数**: 1146
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 18 | 95 | 0 | 76 | 0 | 153 |
-| last60d | 2026-10-10 | 24 | 117 | 0 | 95 | 0 | 297 |
-| 90d | 2026-09-10 | 27 | 129 | 0 | 102 | 0 | 323 |
-| last180d | 2026-06-12 | 46 | 174 | 0 | 119 | 0 | 559 |
-| 360d | 2025-12-14 | 87 | 186 | 0 | 126 | 0 | 825 |
-| last720d | 2024-12-19 | 87 | 186 | 0 | 126 | 0 | 1116 |
+| 30d | 2026-11-10 | 18 | 101 | 0 | 79 | 1 | 174 |
+| last60d | 2026-10-11 | 25 | 123 | 0 | 98 | 1 | 318 |
+| 90d | 2026-09-11 | 27 | 135 | 0 | 105 | 1 | 344 |
+| last180d | 2026-06-13 | 47 | 180 | 0 | 122 | 1 | 580 |
+| 360d | 2025-12-15 | 88 | 192 | 0 | 129 | 1 | 846 |
+| last720d | 2024-12-20 | 88 | 192 | 0 | 129 | 1 | 1146 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [gitpane-aarch64-apple-darwin.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.5/gitpane-aarch64-apple-darwin.tar.gz) | 4.3 MiB | `native/darwin/arm64` |
-| [gitpane-aarch64-unknown-linux-gnu.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.5/gitpane-aarch64-unknown-linux-gnu.tar.gz) | 4.9 MiB | `native/linux/arm64/glibc` |
-| [gitpane-explorer-darwin-arm64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.5/gitpane-explorer-darwin-arm64.vsix) | 4.7 MiB | `native/darwin/arm64` |
-| [gitpane-explorer-darwin-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.5/gitpane-explorer-darwin-x64.vsix) | 5.0 MiB | `native/darwin/x64` |
-| [gitpane-explorer-linux-arm64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.5/gitpane-explorer-linux-arm64.vsix) | 5.2 MiB | `native/linux/arm64` |
-| [gitpane-explorer-linux-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.5/gitpane-explorer-linux-x64.vsix) | 5.5 MiB | `other` |
-| [gitpane-explorer-win32-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.20.5/gitpane-explorer-win32-x64.vsix) | 5.4 MiB | `native/win/x64` |
-| [gitpane-x86_64-apple-darwin.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.5/gitpane-x86_64-apple-darwin.tar.gz) | 4.7 MiB | `native/darwin/x64` |
-| [gitpane-x86_64-pc-windows-msvc.zip](https://github.com/affromero/gitpane/releases/download/v0.20.5/gitpane-x86_64-pc-windows-msvc.zip) | 5.2 MiB | `native/win/x64` |
-| [gitpane-x86_64-unknown-linux-gnu.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.5/gitpane-x86_64-unknown-linux-gnu.tar.gz) | 5.2 MiB | `native/linux/x64/glibc` |
-| [gitpane-x86_64-unknown-linux-musl.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.20.5/gitpane-x86_64-unknown-linux-musl.tar.gz) | 5.3 MiB | `native/linux/x64/musl` |
+| [gitpane-aarch64-apple-darwin.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.21.0/gitpane-aarch64-apple-darwin.tar.gz) | 4.5 MiB | `native/darwin/arm64` |
+| [gitpane-aarch64-unknown-linux-gnu.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.21.0/gitpane-aarch64-unknown-linux-gnu.tar.gz) | 5.1 MiB | `native/linux/arm64/glibc` |
+| [gitpane-explorer-darwin-arm64.vsix](https://github.com/affromero/gitpane/releases/download/v0.21.0/gitpane-explorer-darwin-arm64.vsix) | 4.9 MiB | `native/darwin/arm64` |
+| [gitpane-explorer-darwin-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.21.0/gitpane-explorer-darwin-x64.vsix) | 5.2 MiB | `native/darwin/x64` |
+| [gitpane-explorer-linux-arm64.vsix](https://github.com/affromero/gitpane/releases/download/v0.21.0/gitpane-explorer-linux-arm64.vsix) | 5.4 MiB | `native/linux/arm64` |
+| [gitpane-explorer-linux-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.21.0/gitpane-explorer-linux-x64.vsix) | 5.7 MiB | `other` |
+| [gitpane-explorer-win32-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.21.0/gitpane-explorer-win32-x64.vsix) | 5.7 MiB | `native/win/x64` |
+| [gitpane-x86_64-apple-darwin.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.21.0/gitpane-x86_64-apple-darwin.tar.gz) | 4.9 MiB | `native/darwin/x64` |
+| [gitpane-x86_64-pc-windows-msvc.zip](https://github.com/affromero/gitpane/releases/download/v0.21.0/gitpane-x86_64-pc-windows-msvc.zip) | 5.5 MiB | `native/win/x64` |
+| [gitpane-x86_64-unknown-linux-gnu.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.21.0/gitpane-x86_64-unknown-linux-gnu.tar.gz) | 5.4 MiB | `native/linux/x64/glibc` |
+| [gitpane-x86_64-unknown-linux-musl.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.21.0/gitpane-x86_64-unknown-linux-musl.tar.gz) | 5.6 MiB | `native/linux/x64/musl` |
 
 ## 改进这些数据
 
@@ -89,4 +89,4 @@ gitpane 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T12:40:50Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T17:10:22Z._
