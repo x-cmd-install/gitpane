@@ -1,10 +1,22 @@
+- repo: pkgsrc_current
+  srcname: devel/gitpane
+  binname: gitpane
+  visiblename: devel/gitpane
+  version: 0.20.5
+  origversion: null
+  status: newest
+  summary: Multi-repo Git workspace dashboard for the terminal
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - devel
 - repo: aur
   srcname: gitpane
   binname: gitpane
   visiblename: gitpane
   version: 0.20.3
   origversion: 0.20.3-1
-  status: newest
+  status: outdated
   summary: Multi-repo Git workspace dashboard for the terminal
   maintainers:
     - anelgarhy@aur
@@ -16,7 +28,7 @@
   visiblename: gitpane-bin
   version: 0.20.3
   origversion: 0.20.3-1
-  status: newest
+  status: outdated
   summary: Multi-repo Git workspace dashboard for the terminal
   maintainers:
     - anelgarhy@aur
@@ -53,18 +65,6 @@
   version: 0.16.0
   origversion: null
   status: outdated
-  summary: Multi-repo Git workspace dashboard for the terminal
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - devel
-- repo: pkgsrc_current
-  srcname: devel/gitpane
-  binname: gitpane
-  visiblename: devel/gitpane
-  version: 0.20.3
-  origversion: null
-  status: newest
   summary: Multi-repo Git workspace dashboard for the terminal
   maintainers:
     - pkgsrc-users@netbsd.org
