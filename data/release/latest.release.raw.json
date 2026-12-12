@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 4874880,
       "digest": "sha256:eca7ceeb662d0b498f9f2901402d0f8e7440e8a662d35a9740bd25f6d54a0bd9",
-      "download_count": 2,
+      "download_count": 11,
       "created_at": "2026-12-11T07:17:03Z",
       "updated_at": "2026-12-11T07:17:04Z",
       "browser_download_url": "https://github.com/affromero/gitpane/releases/download/v0.21.1/gitpane-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 5302687,
       "digest": "sha256:c14e2dcea8d4bda6c7a50967722b54fdfe42ff4bf6b42308005e9c828237488b",
-      "download_count": 2,
+      "download_count": 12,
       "created_at": "2026-12-11T07:17:03Z",
       "updated_at": "2026-12-11T07:17:04Z",
       "browser_download_url": "https://github.com/affromero/gitpane/releases/download/v0.21.1/gitpane-aarch64-unknown-linux-gnu.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 5316369,
       "digest": "sha256:e472f3a38579f8549f961d34de553be563649c7982da1abae0e967084ea2a503",
-      "download_count": 1,
+      "download_count": 9,
       "created_at": "2026-12-11T07:17:03Z",
       "updated_at": "2026-12-11T07:17:04Z",
       "browser_download_url": "https://github.com/affromero/gitpane/releases/download/v0.21.1/gitpane-explorer-darwin-arm64.vsix"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 5639939,
       "digest": "sha256:f6e3a3a3514ab9cd9e385cc9fb1f8c7574901190887ccdf789a6263655707325",
-      "download_count": 1,
+      "download_count": 9,
       "created_at": "2026-12-11T07:17:03Z",
       "updated_at": "2026-12-11T07:17:04Z",
       "browser_download_url": "https://github.com/affromero/gitpane/releases/download/v0.21.1/gitpane-explorer-darwin-x64.vsix"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 5767087,
       "digest": "sha256:bd88bfc76aab6b07a5c31c46c1b267f4ba1c536b6d3109d3c041c9ba7677a822",
-      "download_count": 1,
+      "download_count": 10,
       "created_at": "2026-12-11T07:17:03Z",
       "updated_at": "2026-12-11T07:17:04Z",
       "browser_download_url": "https://github.com/affromero/gitpane/releases/download/v0.21.1/gitpane-explorer-linux-arm64.vsix"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 6112512,
       "digest": "sha256:3dda7a9eb861fc79feac2274c08825d487ed1d8afc5efa23bb848232cf2eba47",
-      "download_count": 1,
+      "download_count": 8,
       "created_at": "2026-12-11T07:17:03Z",
       "updated_at": "2026-12-11T07:17:04Z",
       "browser_download_url": "https://github.com/affromero/gitpane/releases/download/v0.21.1/gitpane-explorer-linux-x64.vsix"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 6147276,
       "digest": "sha256:1c6298b044427cec2c5ed747afed31c75d209e8cb9be17517126614928efb248",
-      "download_count": 1,
+      "download_count": 8,
       "created_at": "2026-12-11T07:17:03Z",
       "updated_at": "2026-12-11T07:17:04Z",
       "browser_download_url": "https://github.com/affromero/gitpane/releases/download/v0.21.1/gitpane-explorer-win32-x64.vsix"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 5295033,
       "digest": "sha256:bcf4720d4e038b6dc7f43de525ed3c2aae566b057cfec7f2a8141aa20adcdce0",
-      "download_count": 2,
+      "download_count": 11,
       "created_at": "2026-12-11T07:17:03Z",
       "updated_at": "2026-12-11T07:17:04Z",
       "browser_download_url": "https://github.com/affromero/gitpane/releases/download/v0.21.1/gitpane-x86_64-apple-darwin.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 5912615,
       "digest": "sha256:414a3c23dc20478a76f2ef8179416d5063df2e5a1c53b03244bdf426c61027e2",
-      "download_count": 2,
+      "download_count": 19,
       "created_at": "2026-12-11T07:17:03Z",
       "updated_at": "2026-12-11T07:17:04Z",
       "browser_download_url": "https://github.com/affromero/gitpane/releases/download/v0.21.1/gitpane-x86_64-pc-windows-msvc.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 5745862,
       "digest": "sha256:a72e217ee56744b53ac1ca3dd552cc89ca74425989f6aa295ed5f00499ffabf3",
-      "download_count": 3,
+      "download_count": 12,
       "created_at": "2026-12-11T07:17:03Z",
       "updated_at": "2026-12-11T07:17:04Z",
       "browser_download_url": "https://github.com/affromero/gitpane/releases/download/v0.21.1/gitpane-x86_64-unknown-linux-gnu.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 5961409,
       "digest": "sha256:5b1f0d9c31aae580abee9e78248fcb0c23bad67134f8ee9382fb7914b52923be",
-      "download_count": 2,
+      "download_count": 12,
       "created_at": "2026-12-11T07:17:03Z",
       "updated_at": "2026-12-11T07:17:04Z",
       "browser_download_url": "https://github.com/affromero/gitpane/releases/download/v0.21.1/gitpane-x86_64-unknown-linux-musl.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 1120,
       "digest": "sha256:480224903d31b5750191117cb646dea3c7f66244c87dcb5740aad261868e9b67",
-      "download_count": 1,
+      "download_count": 13,
       "created_at": "2026-12-11T07:17:03Z",
       "updated_at": "2026-12-11T07:17:03Z",
       "browser_download_url": "https://github.com/affromero/gitpane/releases/download/v0.21.1/SHA256SUMS"
