@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 19 | 104 | 0 | 81 | 1 | 189 |
-| last60d | 2026-10-12 | 26 | 128 | 0 | 102 | 1 | 333 |
-| 90d | 2026-09-12 | 28 | 140 | 0 | 109 | 1 | 359 |
-| last180d | 2026-06-14 | 48 | 185 | 0 | 126 | 1 | 595 |
-| 360d | 2025-12-16 | 89 | 197 | 0 | 133 | 1 | 861 |
-| last720d | 2024-12-21 | 89 | 197 | 0 | 133 | 1 | 1167 |
+| 30d | 2026-11-12 | 19 | 97 | 0 | 71 | 1 | 189 |
+| last60d | 2026-10-13 | 26 | 128 | 0 | 102 | 1 | 333 |
+| 90d | 2026-09-13 | 28 | 140 | 0 | 109 | 1 | 359 |
+| last180d | 2026-06-15 | 48 | 185 | 0 | 126 | 1 | 595 |
+| 360d | 2025-12-17 | 89 | 197 | 0 | 133 | 1 | 861 |
+| last720d | 2024-12-22 | 89 | 197 | 0 | 133 | 1 | 1167 |
 
 ## Release assets
 
@@ -81,10 +81,6 @@ Lowest-scoring checks:
 | [gitpane-x86_64-unknown-linux-musl.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.21.1/gitpane-x86_64-unknown-linux-musl.tar.gz) | 5.7 MiB | `native/linux/x64/musl` |
 | [SHA256SUMS](https://github.com/affromero/gitpane/releases/download/v0.21.1/SHA256SUMS) | 1.1 KiB | `other` |
 
-## Distribution status
-
-Reported by **6** distros on [repology.org](https://repology.org/project/gitpane). **1** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for gitpane lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gitpane` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -94,4 +90,4 @@ Install metadata for gitpane lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T17:04:22Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:27:04Z._

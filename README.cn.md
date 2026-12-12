@@ -57,12 +57,12 @@ x install gitpane
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 19 | 104 | 0 | 81 | 1 | 189 |
-| last60d | 2026-10-12 | 26 | 128 | 0 | 102 | 1 | 333 |
-| 90d | 2026-09-12 | 28 | 140 | 0 | 109 | 1 | 359 |
-| last180d | 2026-06-14 | 48 | 185 | 0 | 126 | 1 | 595 |
-| 360d | 2025-12-16 | 89 | 197 | 0 | 133 | 1 | 861 |
-| last720d | 2024-12-21 | 89 | 197 | 0 | 133 | 1 | 1167 |
+| 30d | 2026-11-12 | 19 | 97 | 0 | 71 | 1 | 189 |
+| last60d | 2026-10-13 | 26 | 128 | 0 | 102 | 1 | 333 |
+| 90d | 2026-09-13 | 28 | 140 | 0 | 109 | 1 | 359 |
+| last180d | 2026-06-15 | 48 | 185 | 0 | 126 | 1 | 595 |
+| 360d | 2025-12-17 | 89 | 197 | 0 | 133 | 1 | 861 |
+| last720d | 2024-12-22 | 89 | 197 | 0 | 133 | 1 | 1167 |
 
 ## Release 资产
 
@@ -81,10 +81,6 @@ x install gitpane
 | [gitpane-x86_64-unknown-linux-musl.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.21.1/gitpane-x86_64-unknown-linux-musl.tar.gz) | 5.7 MiB | `native/linux/x64/musl` |
 | [SHA256SUMS](https://github.com/affromero/gitpane/releases/download/v0.21.1/SHA256SUMS) | 1.1 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/gitpane) 上共有 **6** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**4** 个 ⚠️ 使用旧版本。
-
 ## 改进这些数据
 
 gitpane 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `gitpane` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -94,4 +90,4 @@ gitpane 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T17:04:23Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T16:27:05Z._
