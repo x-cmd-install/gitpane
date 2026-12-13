@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 6112512,
       "digest": "sha256:3dda7a9eb861fc79feac2274c08825d487ed1d8afc5efa23bb848232cf2eba47",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-11T07:17:03Z",
       "updated_at": "2026-12-11T07:17:04Z",
       "browser_download_url": "https://github.com/affromero/gitpane/releases/download/v0.21.1/gitpane-explorer-linux-x64.vsix"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 5745862,
       "digest": "sha256:a72e217ee56744b53ac1ca3dd552cc89ca74425989f6aa295ed5f00499ffabf3",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-11T07:17:03Z",
       "updated_at": "2026-12-11T07:17:04Z",
       "browser_download_url": "https://github.com/affromero/gitpane/releases/download/v0.21.1/gitpane-x86_64-unknown-linux-gnu.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 5961409,
       "digest": "sha256:5b1f0d9c31aae580abee9e78248fcb0c23bad67134f8ee9382fb7914b52923be",
-      "download_count": 12,
+      "download_count": 14,
       "created_at": "2026-12-11T07:17:03Z",
       "updated_at": "2026-12-11T07:17:04Z",
       "browser_download_url": "https://github.com/affromero/gitpane/releases/download/v0.21.1/gitpane-x86_64-unknown-linux-musl.tar.gz"
