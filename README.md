@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 145 · **Forks**: 5 · **Open issues**: 137 · **Contributors**: 3
+- **Stars**: 146 · **Forks**: 5 · **Open issues**: 137 · **Contributors**: 3
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 17 | 80 | 0 | 61 | 0 | 138 |
-| last60d | 2026-10-15 | 27 | 132 | 0 | 106 | 0 | 344 |
-| 90d | 2026-09-15 | 29 | 145 | 0 | 113 | 0 | 361 |
-| last180d | 2026-06-17 | 49 | 190 | 0 | 130 | 0 | 603 |
-| 360d | 2025-12-19 | 90 | 202 | 0 | 137 | 0 | 874 |
-| last720d | 2024-12-24 | 90 | 202 | 0 | 137 | 0 | 1186 |
+| 30d | 2026-11-15 | 16 | 77 | 0 | 58 | 0 | 138 |
+| last60d | 2026-10-16 | 27 | 132 | 0 | 105 | 0 | 344 |
+| 90d | 2026-09-16 | 29 | 145 | 0 | 113 | 0 | 361 |
+| last180d | 2026-06-18 | 49 | 189 | 0 | 130 | 0 | 603 |
+| 360d | 2025-12-20 | 90 | 202 | 0 | 137 | 0 | 874 |
+| last720d | 2024-12-25 | 90 | 202 | 0 | 137 | 0 | 1186 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for gitpane lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:12:38Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:26:12Z._
