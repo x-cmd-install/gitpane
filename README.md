@@ -14,11 +14,11 @@ x install gitpane
 
 ## Code insight
 
-Total: **120,203** lines of code across **405** files in the top 5 languages.
+Total: **121,417** lines of code across **407** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 81,923 | 1,732 | 5,894 | 235 |
+| Rust | 83,137 | 1,778 | 5,972 | 237 |
 | JavaScript | 35,595 | 98 | 1,883 | 151 |
 | Python | 1,794 | 7 | 193 | 14 |
 | Css | 394 | 0 | 30 | 3 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.22.0` (2026-12-14)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-16
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 146 · **Forks**: 5 · **Open issues**: 137 · **Contributors**: 3
+- **Stars**: 146 · **Forks**: 5 · **Open issues**: 138 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 90 · **Merged PRs**: 202 · **Open PRs**: 0 · **Closed issues**: 137 · **Open issues**: 0 · **Commits**: 1186
+- **Releases**: 90 · **Merged PRs**: 203 · **Open PRs**: 0 · **Closed issues**: 138 · **Open issues**: 0 · **Commits**: 1190
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 16 | 77 | 0 | 58 | 0 | 138 |
-| last60d | 2026-10-16 | 27 | 132 | 0 | 105 | 0 | 344 |
-| 90d | 2026-09-16 | 29 | 145 | 0 | 113 | 0 | 361 |
-| last180d | 2026-06-18 | 49 | 189 | 0 | 130 | 0 | 603 |
-| 360d | 2025-12-20 | 90 | 202 | 0 | 137 | 0 | 874 |
-| last720d | 2024-12-25 | 90 | 202 | 0 | 137 | 0 | 1186 |
+| 30d | 2026-11-16 | 15 | 78 | 0 | 56 | 0 | 141 |
+| last60d | 2026-10-17 | 27 | 133 | 0 | 106 | 0 | 347 |
+| 90d | 2026-09-17 | 29 | 144 | 0 | 114 | 0 | 364 |
+| last180d | 2026-06-19 | 49 | 190 | 0 | 131 | 0 | 606 |
+| 360d | 2025-12-21 | 90 | 203 | 0 | 138 | 0 | 877 |
+| last720d | 2024-12-26 | 90 | 203 | 0 | 138 | 0 | 1190 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for gitpane lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:26:12Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:24:19Z._
