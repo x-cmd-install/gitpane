@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.24.0` (2026-12-22)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-24
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 147 · **Forks**: 5 · **Open issues**: 163 · **Contributors**: 3
+- **Stars**: 148 · **Forks**: 5 · **Open issues**: 163 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 92 · **Merged PRs**: 234 · **Open PRs**: 0 · **Closed issues**: 163 · **Open issues**: 0 · **Commits**: 1331
+- **Releases**: 92 · **Merged PRs**: 235 · **Open PRs**: 1 · **Closed issues**: 163 · **Open issues**: 0 · **Commits**: 1333
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 10 | 66 | 0 | 47 | 0 | 190 |
-| last60d | 2026-10-25 | 29 | 163 | 0 | 131 | 0 | 432 |
-| 90d | 2026-09-25 | 29 | 167 | 0 | 133 | 0 | 437 |
-| last180d | 2026-06-27 | 50 | 220 | 0 | 156 | 0 | 644 |
-| 360d | 2025-12-29 | 92 | 234 | 0 | 163 | 0 | 964 |
-| last720d | 2025-01-03 | 92 | 234 | 0 | 163 | 0 | 1331 |
+| 30d | 2026-11-25 | 9 | 66 | 1 | 47 | 0 | 191 |
+| last60d | 2026-10-26 | 29 | 164 | 1 | 131 | 0 | 433 |
+| 90d | 2026-09-26 | 29 | 168 | 1 | 133 | 0 | 438 |
+| last180d | 2026-06-28 | 49 | 221 | 1 | 156 | 0 | 645 |
+| 360d | 2025-12-30 | 92 | 235 | 1 | 163 | 0 | 965 |
+| last720d | 2025-01-04 | 92 | 235 | 1 | 163 | 0 | 1333 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for gitpane lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:47:28Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:13:39Z._
