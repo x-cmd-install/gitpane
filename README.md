@@ -14,15 +14,15 @@ x install gitpane
 
 ## Code insight
 
-Total: **140,617** lines of code across **450** files in the top 5 languages.
+Total: **154,285** lines of code across **497** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 99,941 | 2,028 | 7,209 | 272 |
-| JavaScript | 37,894 | 104 | 2,019 | 159 |
-| Python | 1,832 | 7 | 196 | 14 |
-| Css | 417 | 0 | 30 | 3 |
-| Json | 208 | 0 | 0 | 2 |
+| Rust | 107,882 | 2,174 | 7,862 | 302 |
+| JavaScript | 39,845 | 190 | 2,181 | 169 |
+| Json | 2,371 | 0 | 0 | 8 |
+| Python | 1,843 | 7 | 196 | 14 |
+| Toml | 1,759 | 159 | 161 | 4 |
 
 ## OpenSSF Scorecard
 
@@ -41,45 +41,45 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.24.0` (2026-12-22)
-- **Last commit**: 2026-12-28
+- **Latest**: `v0.25.0` (2026-12-29)
+- **Last commit**: 2026-12-29
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 148 · **Forks**: 6 · **Open issues**: 163 · **Contributors**: 3
+- **Stars**: 148 · **Forks**: 6 · **Open issues**: 168 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 92 · **Merged PRs**: 237 · **Open PRs**: 0 · **Closed issues**: 163 · **Open issues**: 0 · **Commits**: 1339
+- **Releases**: 93 · **Merged PRs**: 242 · **Open PRs**: 0 · **Closed issues**: 168 · **Open issues**: 0 · **Commits**: 1377
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 8 | 60 | 0 | 42 | 0 | 166 |
-| last60d | 2026-10-30 | 29 | 157 | 0 | 122 | 0 | 335 |
-| 90d | 2026-09-30 | 29 | 169 | 0 | 132 | 0 | 440 |
-| last180d | 2026-07-02 | 47 | 222 | 0 | 156 | 0 | 641 |
-| 360d | 2026-01-03 | 92 | 237 | 0 | 163 | 0 | 967 |
-| last720d | 2025-01-08 | 92 | 237 | 0 | 163 | 0 | 1339 |
+| 30d | 2026-11-30 | 8 | 65 | 0 | 47 | 0 | 186 |
+| last60d | 2026-10-31 | 27 | 160 | 0 | 125 | 0 | 355 |
+| 90d | 2026-10-01 | 30 | 174 | 0 | 137 | 0 | 460 |
+| last180d | 2026-07-03 | 48 | 227 | 0 | 161 | 0 | 661 |
+| 360d | 2026-01-04 | 93 | 242 | 0 | 168 | 0 | 987 |
+| last720d | 2025-01-09 | 93 | 242 | 0 | 168 | 0 | 1377 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [gitpane-aarch64-apple-darwin.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.24.0/gitpane-aarch64-apple-darwin.tar.gz) | 4.6 MiB | `native/darwin/arm64` |
-| [gitpane-aarch64-unknown-linux-gnu.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.24.0/gitpane-aarch64-unknown-linux-gnu.tar.gz) | 5.2 MiB | `native/linux/arm64/glibc` |
-| [gitpane-explorer-darwin-arm64.vsix](https://github.com/affromero/gitpane/releases/download/v0.24.0/gitpane-explorer-darwin-arm64.vsix) | 5.0 MiB | `native/darwin/arm64` |
-| [gitpane-explorer-darwin-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.24.0/gitpane-explorer-darwin-x64.vsix) | 5.2 MiB | `native/darwin/x64` |
-| [gitpane-explorer-linux-arm64.vsix](https://github.com/affromero/gitpane/releases/download/v0.24.0/gitpane-explorer-linux-arm64.vsix) | 5.7 MiB | `native/linux/arm64` |
-| [gitpane-explorer-linux-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.24.0/gitpane-explorer-linux-x64.vsix) | 5.8 MiB | `other` |
-| [gitpane-explorer-win32-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.24.0/gitpane-explorer-win32-x64.vsix) | 5.4 MiB | `native/win/x64` |
-| [gitpane-x86_64-apple-darwin.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.24.0/gitpane-x86_64-apple-darwin.tar.gz) | 4.9 MiB | `native/darwin/x64` |
-| [gitpane-x86_64-pc-windows-msvc.zip](https://github.com/affromero/gitpane/releases/download/v0.24.0/gitpane-x86_64-pc-windows-msvc.zip) | 5.2 MiB | `native/win/x64` |
-| [gitpane-x86_64-unknown-linux-gnu.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.24.0/gitpane-x86_64-unknown-linux-gnu.tar.gz) | 5.4 MiB | `native/linux/x64/glibc` |
-| [gitpane-x86_64-unknown-linux-musl.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.24.0/gitpane-x86_64-unknown-linux-musl.tar.gz) | 5.5 MiB | `native/linux/x64/musl` |
-| [SHA256SUMS](https://github.com/affromero/gitpane/releases/download/v0.24.0/SHA256SUMS) | 1.1 KiB | `other` |
+| [gitpane-aarch64-apple-darwin.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.25.0/gitpane-aarch64-apple-darwin.tar.gz) | 4.7 MiB | `native/darwin/arm64` |
+| [gitpane-aarch64-unknown-linux-gnu.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.25.0/gitpane-aarch64-unknown-linux-gnu.tar.gz) | 5.3 MiB | `native/linux/arm64/glibc` |
+| [gitpane-explorer-darwin-arm64.vsix](https://github.com/affromero/gitpane/releases/download/v0.25.0/gitpane-explorer-darwin-arm64.vsix) | 5.2 MiB | `native/darwin/arm64` |
+| [gitpane-explorer-darwin-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.25.0/gitpane-explorer-darwin-x64.vsix) | 5.4 MiB | `native/darwin/x64` |
+| [gitpane-explorer-linux-arm64.vsix](https://github.com/affromero/gitpane/releases/download/v0.25.0/gitpane-explorer-linux-arm64.vsix) | 5.9 MiB | `native/linux/arm64` |
+| [gitpane-explorer-linux-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.25.0/gitpane-explorer-linux-x64.vsix) | 6.0 MiB | `other` |
+| [gitpane-explorer-win32-x64.vsix](https://github.com/affromero/gitpane/releases/download/v0.25.0/gitpane-explorer-win32-x64.vsix) | 5.6 MiB | `native/win/x64` |
+| [gitpane-x86_64-apple-darwin.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.25.0/gitpane-x86_64-apple-darwin.tar.gz) | 5.0 MiB | `native/darwin/x64` |
+| [gitpane-x86_64-pc-windows-msvc.zip](https://github.com/affromero/gitpane/releases/download/v0.25.0/gitpane-x86_64-pc-windows-msvc.zip) | 5.3 MiB | `native/win/x64` |
+| [gitpane-x86_64-unknown-linux-gnu.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.25.0/gitpane-x86_64-unknown-linux-gnu.tar.gz) | 5.5 MiB | `native/linux/x64/glibc` |
+| [gitpane-x86_64-unknown-linux-musl.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.25.0/gitpane-x86_64-unknown-linux-musl.tar.gz) | 5.6 MiB | `native/linux/x64/musl` |
+| [SHA256SUMS](https://github.com/affromero/gitpane/releases/download/v0.25.0/SHA256SUMS) | 1.1 KiB | `other` |
 
 ## Improve this data
 
@@ -90,4 +90,4 @@ Install metadata for gitpane lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:45:22Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:30:41Z._
