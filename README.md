@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 148 · **Forks**: 6 · **Open issues**: 168 · **Contributors**: 3
+- **Stars**: 149 · **Forks**: 6 · **Open issues**: 168 · **Contributors**: 3
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 8 | 65 | 0 | 47 | 0 | 186 |
-| last60d | 2026-10-31 | 27 | 160 | 0 | 125 | 0 | 355 |
-| 90d | 2026-10-01 | 30 | 174 | 0 | 137 | 0 | 460 |
-| last180d | 2026-07-03 | 48 | 227 | 0 | 161 | 0 | 661 |
-| 360d | 2026-01-04 | 93 | 242 | 0 | 168 | 0 | 987 |
-| last720d | 2025-01-09 | 93 | 242 | 0 | 168 | 0 | 1377 |
+| 30d | 2026-12-01 | 8 | 65 | 0 | 46 | 0 | 186 |
+| last60d | 2026-11-01 | 26 | 160 | 0 | 125 | 0 | 355 |
+| 90d | 2026-10-02 | 30 | 174 | 0 | 137 | 0 | 460 |
+| last180d | 2026-07-04 | 48 | 227 | 0 | 161 | 0 | 661 |
+| 360d | 2026-01-05 | 93 | 242 | 0 | 168 | 0 | 987 |
+| last720d | 2025-01-10 | 93 | 242 | 0 | 168 | 0 | 1377 |
 
 ## Release assets
 
@@ -81,6 +81,10 @@ Lowest-scoring checks:
 | [gitpane-x86_64-unknown-linux-musl.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.25.0/gitpane-x86_64-unknown-linux-musl.tar.gz) | 5.6 MiB | `native/linux/x64/musl` |
 | [SHA256SUMS](https://github.com/affromero/gitpane/releases/download/v0.25.0/SHA256SUMS) | 1.1 KiB | `other` |
 
+## Distribution status
+
+Reported by **9** distros on [repology.org](https://repology.org/project/gitpane). **1** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
 ## Improve this data
 
 Install metadata for gitpane lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gitpane` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +94,4 @@ Install metadata for gitpane lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:30:41Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:27:11Z._
