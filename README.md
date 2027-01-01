@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.25.0` (2026-12-29)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-31
 - **Assets in release**: 12
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 93 · **Merged PRs**: 242 · **Open PRs**: 0 · **Closed issues**: 168 · **Open issues**: 0 · **Commits**: 1377
+- **Releases**: 93 · **Merged PRs**: 244 · **Open PRs**: 0 · **Closed issues**: 168 · **Open issues**: 0 · **Commits**: 1382
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 8 | 65 | 0 | 46 | 0 | 186 |
-| last60d | 2026-11-01 | 26 | 160 | 0 | 125 | 0 | 355 |
-| 90d | 2026-10-02 | 30 | 174 | 0 | 137 | 0 | 460 |
-| last180d | 2026-07-04 | 48 | 227 | 0 | 161 | 0 | 661 |
-| 360d | 2026-01-05 | 93 | 242 | 0 | 168 | 0 | 987 |
-| last720d | 2025-01-10 | 93 | 242 | 0 | 168 | 0 | 1377 |
+| 30d | 2026-12-02 | 8 | 67 | 0 | 46 | 0 | 188 |
+| last60d | 2026-11-02 | 26 | 161 | 0 | 122 | 0 | 357 |
+| 90d | 2026-10-03 | 30 | 176 | 0 | 137 | 0 | 462 |
+| last180d | 2026-07-05 | 48 | 229 | 0 | 161 | 0 | 663 |
+| 360d | 2026-01-06 | 93 | 244 | 0 | 168 | 0 | 989 |
+| last720d | 2025-01-11 | 93 | 244 | 0 | 168 | 0 | 1382 |
 
 ## Release assets
 
@@ -81,10 +81,6 @@ Lowest-scoring checks:
 | [gitpane-x86_64-unknown-linux-musl.tar.gz](https://github.com/affromero/gitpane/releases/download/v0.25.0/gitpane-x86_64-unknown-linux-musl.tar.gz) | 5.6 MiB | `native/linux/x64/musl` |
 | [SHA256SUMS](https://github.com/affromero/gitpane/releases/download/v0.25.0/SHA256SUMS) | 1.1 KiB | `other` |
 
-## Distribution status
-
-Reported by **9** distros on [repology.org](https://repology.org/project/gitpane). **1** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for gitpane lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gitpane` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -94,4 +90,4 @@ Install metadata for gitpane lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:27:11Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:59:27Z._
