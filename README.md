@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 8 | 67 | 0 | 46 | 0 | 188 |
-| last60d | 2026-11-02 | 26 | 161 | 0 | 122 | 0 | 357 |
-| 90d | 2026-10-03 | 30 | 176 | 0 | 137 | 0 | 462 |
-| last180d | 2026-07-05 | 48 | 229 | 0 | 161 | 0 | 663 |
-| 360d | 2026-01-06 | 93 | 244 | 0 | 168 | 0 | 989 |
-| last720d | 2025-01-11 | 93 | 244 | 0 | 168 | 0 | 1382 |
+| 30d | 2026-12-03 | 8 | 61 | 0 | 44 | 0 | 188 |
+| last60d | 2026-11-03 | 26 | 160 | 0 | 121 | 0 | 357 |
+| 90d | 2026-10-04 | 30 | 176 | 0 | 137 | 0 | 462 |
+| last180d | 2026-07-06 | 48 | 229 | 0 | 161 | 0 | 663 |
+| 360d | 2026-01-07 | 93 | 244 | 0 | 168 | 0 | 989 |
+| last720d | 2025-01-12 | 93 | 244 | 0 | 168 | 0 | 1382 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for gitpane lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:59:27Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:23:28Z._
